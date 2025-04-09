@@ -1,0 +1,1 @@
+This file lists the files where modifications have been made to playwright for extending or customizing functionality.
