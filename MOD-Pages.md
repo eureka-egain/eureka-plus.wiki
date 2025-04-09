@@ -25,4 +25,26 @@ This file lists the files where modifications have been made to playwright for e
 * Skip HAR entries after they are called once.
 * Normalize URL by excluding the dynamic timestamp URL parameter.
 
+***
+## Error Handling:
+### E2BIG error due to large number of commits during first release
+```js
+ [
+            "@semantic-release/release-notes-generator",
+            {
+                writerOpts: {
+                    // Custom release notes template
+                    mainTemplate: `
+                        # Release Notes for Version {{version}}
 
+                        ## Custom Message
+                        This is a custom release note message for version {{version}}.
+
+                        {{#each commits}}
+                        - {{this.subject}}
+                        {{/each}}
+                    `,
+                },
+            },
+        ],
+```
