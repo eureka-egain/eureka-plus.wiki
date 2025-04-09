@@ -15,6 +15,8 @@ This file lists the files where modifications have been made to playwright for e
 
 `utils/workspace.js`
 * Modify paths to packages as per eureka structure.
+* IMPORTANT: Comment out the `child_process.execSync('npm i')` to avoid running npm install since the dependencies are not published yet.
+* IMPORTANT: Comment out `die(`\n  ERROR: workspace is inconsistent!...` to avoid failing our custom build process.
 
 `packages/playwright-core/src/server/codegen/javascript.ts`
 * Add handling for placing the HAR file using dynamic path structure.
