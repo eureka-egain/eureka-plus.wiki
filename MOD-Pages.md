@@ -25,6 +25,9 @@ This file lists the files where modifications have been made to playwright for e
 * Skip HAR entries after they are called once.
 * Normalize URL by excluding the dynamic timestamp URL parameter.
 
+`packages/playwright-core/src/utils/isomorphic/urlMatch.ts`
+* Remove support for GLOB patterns and only directly support RegExp
+
 ***
 ## Error Handling:
 ### E2BIG error due to large number of commits during first release
