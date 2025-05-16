@@ -28,6 +28,12 @@ This file lists the files where modifications have been made to playwright for e
 `packages/playwright-core/src/utils/isomorphic/urlMatch.ts`
 * Remove support for GLOB patterns and only directly support RegExp
 
+`packages/playwright-core/src/server/har/harRecorder.ts`
+* Only store Fetch/XHR requests.
+
+`packages/playwright-core/src/server/har/harTracer.ts`
+* Add request resource type into the harEntry so we can use it to only store XHR requests later.
+
 ***
 ## Error Handling:
 ### E2BIG error due to large number of commits during first release
